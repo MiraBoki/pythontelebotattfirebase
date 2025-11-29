@@ -1,0 +1,137 @@
+=> Create Virtual Environment 
+
+    #Windows
+    py -m venv myenv
+
+    => for activate 
+
+        #Windows
+        .\myenv\Scripts\activate            // activate
+
+        pip3 list 
+
+        deactivate                          // deactivate
+
+        pip3 list
+
+-------------------------------------------------------------------------------
+
+=> python env   ( v 1.1.1 )
+
+(i) Install 
+
+    https://pypi.org/project/python-dotenv/
+
+    pip3 install python-dotenv
+
+    pip3 list
+
+(ii) Create 
+
+    create .env file
+
+(iii) Import
+
+    from dotenv import load_dotenv
+    import os
+    
+    load_dotenv()
+
+
+-------------------------------------------------------------------------------
+
+=> Telegram Bot ( v 22.5 )
+
+    https://python-telegram-bot.org/
+    
+    pip install python-telegram-bot
+    
+    pip3 list
+
+-------------------------------------------------------------------------------
+
+=> Get Telegram Token Key 
+
+    (i) From Google or Telegram app , find @BotFather
+        https://telegram.me/BotFather
+    
+    (ii) Create a new bot
+        click start or send /start
+        Send /newbot 
+
+            BotFather will ask for:
+                Bot name for your bot = py3botl73
+                Bot name must end with "bot" = @py3botl73_bot
+
+    (iii) Copy your API Token 
+
+        Done! Congratulations on your new bot. You will find it at t.me/py3botl73_bot. You can now add a description, about section and profile picture for your bot, see /help for a list of commands. By the way, when you've finished creating your cool bot, ping our Bot Support if you want a better username for it. Just make sure the bot is fully operational before you do this.
+
+        Use this token to access the HTTP API:
+        8221454362:AAH1vqzaoq1OaD7k32e4fqB91gqDCnAzqt4
+        Keep your token secure and store it safely, it can be used by anyone to control your bot.
+
+        For a description of the Bot API, see this page: https://core.telegram.org/bots/api
+
+-------------------------------------------------------------------------------
+
+https://firebase.google.com
+
+Click to Go to console > Get started >Create a new Firebase project
+Project Name = Python B1 Project
+
+Enable Gemini in Firebase = Uncheck
+Click Continue
+
+Enable Google Analytics for this project = Uncheck 
+Click Create Project > Continue > Continue
+
+----------------------------------------------
+
+=> Register An App For Web 
+
+  => Config API key for Firebase SDK Code ( Software Development Kit)
+    
+    Click "Project overview" > Project settings > General > "web icon"
+
+    Register app > App nickname = attformapp
+      Also set up Firebase Hosting for this app.Learn more = Uncheck
+      click "Register app" > click "Continue to console"
+
+----------------------------------------------
+
+=> Create Database
+
+    Build > Firestore Database > Create Database
+      (i) Select edition > Standard edition > click "next"
+      (ii) Database ID & locaiion
+            Database ID = (default)
+            locaiion = asia-southeast1 (Singapore)
+            click "next"
+      (iii) Configure > Start in production mode > click "Create"
+
+
+=> Error for writing ( PERMISSION_DENIED )
+
+    Build > Firestore Database > Rules > allow read, write: if true; > "Publish"
+  
+
+------------------------------------------------------------------------------- 
+
+=> firebase module    ( v 9.4.0 )
+
+    https://firebase.google.com/docs/firestore/quickstart#python
+    or 
+    https://pypi.org/project/firebase-admin/
+
+    pip install firebase-admin
+
+    pip3 list
+
+    (i) how to get Firebase Service Account as json file
+
+        Go to Firebase Console > Open your Firebase project > Project Overview > Project Setting 
+        > Service Accounts > select python > click generate new private key > click Generate Key
+        after download "serviceAccountKey.json"
+
+-------------------------------------------------------------------------------
